@@ -300,6 +300,15 @@ footer a{color:#f3cfc6}
 .bar.show{transform:none}
 .bar .btn{width:100%}
 @media(min-width:860px){.bar{display:none}}
+.wa-fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:22;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:bottom .35s var(--ease),transform .2s;-webkit-tap-highlight-color:transparent}
+.wa-fab svg{width:32px;height:32px}
+.wa-fab::before{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 0 rgba(37,211,102,.55);animation:waring 2.8s 1.5s infinite}
+@keyframes waring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%,100%{box-shadow:0 0 0 16px rgba(37,211,102,0)}}
+@media(hover:hover){.wa-fab:hover{transform:scale(1.07)}}
+@media(max-width:859px){.bar.show ~ .wa-fab{bottom:calc(86px + env(safe-area-inset-bottom,0px))}}
+@media(min-width:860px){.wa-fab{right:28px;bottom:28px;width:64px;height:64px}}
+@media(prefers-reduced-motion:reduce){.wa-fab::before{animation:none}}
+
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.petals{display:none}.marq .row,.loop .row{flex-wrap:wrap;width:auto}}
 </style>
 <script>document.documentElement.classList.add(('IntersectionObserver' in window)?'js':'nojs')</script>
@@ -531,6 +540,7 @@ footer a{color:#f3cfc6}
 </footer>
 
 <div class="bar" id="bar"><a class="btn" href="#agendar">Agendar minha avaliação</a></div>
+<a class="wa-fab" id="wa-fab" href="https://wa.me/5561996428556?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20tratamento%20para%20estrias." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.02 3 3.3 8.7 3.3 15.72c0 2.24.59 4.43 1.7 6.36L3.2 28.8l6.9-1.8a12.7 12.7 0 0 0 5.94 1.5h.01c7.02 0 12.74-5.7 12.74-12.72C28.8 8.7 23.06 3 16.04 3Zm0 23.27h-.01c-1.9 0-3.77-.51-5.4-1.48l-.39-.23-4.1 1.07 1.1-3.99-.25-.41a10.5 10.5 0 0 1-1.62-5.6c0-5.83 4.75-10.57 10.6-10.57 2.83 0 5.49 1.1 7.49 3.1a10.5 10.5 0 0 1 3.1 7.48c0 5.84-4.75 10.58-10.52 10.63Zm5.8-7.92c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.19.21-.37.24-.69.08-.32-.16-1.34-.5-2.55-1.58-.94-.84-1.58-1.88-1.77-2.2-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.71-1.71-.98-2.35-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65s1.14 3.07 1.3 3.28c.16.21 2.24 3.42 5.43 4.8.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.14-1.51.27-.74.27-1.38.19-1.51-.08-.13-.29-.21-.61-.37Z"/></svg></a>
 
 <script>
 {
